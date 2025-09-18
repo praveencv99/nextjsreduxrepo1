@@ -1,0 +1,50 @@
+{
+  "name": "recipe-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "client": "next dev",
+    "build": "next build",
+    "start": "node backend/server.js",
+    "server": "nodemon backend/server.js",
+    "lint": "next lint",
+    "dev": "concurrently \"yarn client\" \"yarn server\""
+  },
+  "dependencies": {
+    "@babel/core": "^7.17.9",
+    "@headlessui/react": "^1.5.0",
+    "@heroicons/react": "^1.0.6",
+    "@reduxjs/toolkit": "^1.8.1",
+    "@tailwindcss/forms": "^0.5.0",
+    "autoprefixer": "^10.4.4",
+    "axios": "^0.26.1",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.0",
+    "cloudinary": "^1.29.1",
+    "colors": "^1.4.0",
+    "cors": "^2.8.5",
+    "datauri": "^4.1.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.17.3",
+    "express-async-handler": "^1.2.0",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^6.2.11",
+    "multer": "^1.4.4",
+    "multer-storage-cloudinary": "^4.0.0",
+    "next": "12.1.4",
+    "path": "^0.12.7",
+    "postcss": "^8.4.12",
+    "react": "18.0.0",
+    "react-dom": "18.0.0",
+    "react-icons": "^4.3.1",
+    "react-redux": "^8.0.1",
+    "react-toastify": "^8.2.0",
+    "redux": "^4.2.0",
+    "restful-react": "^15.9.4",
+    "tailwindcss": "^3.0.24"
+  },
+  "devDependencies": {
+    "concurrently": "^7.1.0",
+    "nodemon": "^2.0.15"
+  }
+}
